@@ -1,0 +1,3 @@
+displayName = Summoner Variety Pack!
+author = goat
+version = 0.1
