@@ -1,0 +1,10 @@
+{
+  "rootNamespace": "SummonerVarietyPack",
+  "fileMap": {
+    "Content\\Items\\Buffs\\MythOfMythrilBuff.cs": "SummonerVarietyPack.Content.Items.Buffs",
+    "Content\\Items\\Projectiles\\MythOfMythrilMinion.cs": "SummonerVarietyPack.Content.Items.Projectiles",
+    "Content\\Projectiles\\Minions\\MythOfMythrilMinion.cs": "SummonerVarietyPack.Content.Projectiles.Minions",
+    "Override\\GIveTestOnJoin.cs": "SummonerVarietyPack.Override",
+    "Content\\Items\\Weapons\\BaselineSummoner.cs": "SummonerVarietyPack.Content.Items.Weapons"
+  }
+}
